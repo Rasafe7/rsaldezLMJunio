@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gestión de Exámenes</title>
+</head>
+
+<body>
+
+	<h1>Gestión de Exámenes</h1>
+<!-- Formulario de introducción de datos de los examénes -->
+	<form id="formulario">
+
+		Asignatura: <input type="text" id="asignatura"> <br>
+		<br> Comentario: <input type="text" id="comentario"> <br>
+		<br> Duración: <input type="number" id="duracion"> <br>
+		<br> Fecha: <input type="date" id="fecha"> <br>
+		<br> <input type="button" value="Registrar" id="btnRegistrar">
+
+	</form>
+
+	<br>
+<!-- Botonera con los filtros -->
+	<input type="button" value="Todas" id="botonTodas">
+	<input type="button" value="Próximas" id="botonProximas">
+	<input type="button" value="Últimas 10" id="boton10">
+	<input type="button" value="Profesor Furioso" id="botonFurioso">
+
+	<h2>Media asistencia:</h2>	
+	<p id="media">0</p>
+
+
+
+<!-- Tabla de exámenes -->
+	<table border="1">
+		<thead>
+			<tr>
+				<th>Asignatura</th>
+				<th>Comentario</th>
+				<th>Duración</th>
+				<th>Fecha</th>
+				<th>Presentados</th>
+				<th>Suspendidos</th>
+				<th>Acciones</th>
+			</tr>
+		</thead>
+		<tbody id="tabla">
+		</tbody>
+
+	</table>
+
+	<h2 id="tituloFurioso"></h2>
+
+	<ul id="listaFurioso"></ul>
+
+	<script src="script.js"></script>
+
+</body>
+</html>
